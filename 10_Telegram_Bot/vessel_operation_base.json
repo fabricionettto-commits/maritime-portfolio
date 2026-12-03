@@ -1,4 +1,4 @@
-﻿{
+{
   "vessels": [
     {
       "key": "MERCURY",
@@ -7,9 +7,9 @@
       "rotation": ["USNYC", "USHOU", "USNFK", "USNFK"],
       "last_port_eta": "2026-04-15",
       "reports": {
-        "booking": "file:///C:/capacity_planner/booking_reports/Vessel/Mercury_Voyage_1/Report_vessel_alpha_2.html",
-        "upcoming": "file:///C:/capacity_planner/booking_reports/Vessel/Mercury_Voyage_1/Report_Disch_Load_Mercury.html",
-        "departed": "file:///C:/capacity_planner/booking_reports/Vessel/Mercury_Voyage_1/Report_Movies_MERCURY_VOYAGE_1_All_Ports.html",
+        "booking": "reports/Mercury_Voyage_1/Report_vessel_alpha_2.html",
+        "upcoming": "reports/Mercury_Voyage_1/Report_Disch_Load_Mercury.html",
+        "departed": "reports/Mercury_Voyage_1/Report_Movies_MERCURY_VOYAGE_1_All_Ports.html",
         "local_html": "C:/Users/Portfolio_User/Portfolio Workspace/demo service SERVICE - Database/APP/Telegram_Bot/reports/Report_Movies_MERCURY_VOYAGE_1_All_Ports.html",
         "local_html_upcoming": "C:/Users/Portfolio_User/Portfolio Workspace/demo service SERVICE - Database/APP/Telegram_Bot/reports/Report_Disch_Load_Mercury.html",
         "web_url": "Report_Movies_MERCURY_VOYAGE_1_All_Ports.html",
@@ -25,9 +25,9 @@
       "rotation": ["USNYC", "USHOU", "USNFK"],
       "last_port_eta": "2026-04-27",
       "reports": {
-        "booking": "file:///C:/capacity_planner/booking_reports/Vessel/Venus_Voyage_2/Report_VENUS_VOYAGE_2e.html",
-        "upcoming": "file:///C:/capacity_planner/booking_reports/Vessel/Venus_Voyage_2/Report_Disch_Load_VENUS.html",
-        "departed": "file:///C:/capacity_planner/booking_reports/Vessel/Venus_Voyage_2/Report_Disch_Load_VENUS.html",
+        "booking": "reports/Venus_Voyage_2/Report_VENUS_VOYAGE_2e.html",
+        "upcoming": "reports/Venus_Voyage_2/Report_Disch_Load_VENUS.html",
+        "departed": "reports/Venus_Voyage_2/Report_Disch_Load_VENUS.html",
         "local_html": "C:/Users/Portfolio_User/Portfolio Workspace/demo service SERVICE - Database/APP/Telegram_Bot/reports/Report_Disch_Load_Venus.html",
         "local_html_upcoming": "C:/Users/Portfolio_User/Portfolio Workspace/demo service SERVICE - Database/APP/Telegram_Bot/reports/Report_VENUS_VOYAGE_2e.html",
         "web_url": "Report_Disch_Load_Venus.html",
@@ -43,9 +43,9 @@
       "rotation": ["USNYC", "USHOU", "USNFK", "USNFK"],
       "last_port_eta": "2026-05-03",
       "reports": {
-        "booking": "file:///C:/capacity_planner/booking_reports/Vessel/Neptune_Voyage_3/Report_Neptune_Voyage_3.html",
-        "upcoming": "file:///C:/capacity_planner/booking_reports/Vessel/Neptune_Voyage_3/Report_Disch_Load_Neptune_Voyage_3.html",
-        "departed": "file:///C:/capacity_planner/booking_reports/Vessel/Neptune_Voyage_3/Report_Disch_Load_Neptune_Voyage_3.html",
+        "booking": "reports/Neptune_Voyage_3/Report_Neptune_Voyage_3.html",
+        "upcoming": "reports/Neptune_Voyage_3/Report_Disch_Load_Neptune_Voyage_3.html",
+        "departed": "reports/Neptune_Voyage_3/Report_Disch_Load_Neptune_Voyage_3.html",
         "local_html": "C:/Users/Portfolio_User/Portfolio Workspace/demo service SERVICE - Database/APP/Telegram_Bot/reports/Report_Disch_Load_Neptune_Voyage_3.html",
         "local_html_upcoming": "C:/Users/Portfolio_User/Portfolio Workspace/demo service SERVICE - Database/APP/Telegram_Bot/reports/Report_Neptune_Voyage_3.html",
         "web_url": "Report_Disch_Load_Neptune_Voyage_3.html",
